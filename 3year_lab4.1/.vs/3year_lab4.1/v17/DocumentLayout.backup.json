@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elise\\OneDrive\\\u0423\u041D\u0418\u041A\\3\u041A\u0443\u0440\u0441\\\u0417\u041E\u0421\\3year_lab4.1\\3year_lab4.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38762062-625F-4914-B3D7-72D3BC1D130C}|3year_lab4.1.vcxproj|C:\\Users\\elise\\OneDrive\\\u0423\u041D\u0418\u041A\\3\u041A\u0443\u0440\u0441\\\u0417\u041E\u0421\\3year_lab4.1\\3year_lab4.1\\3year_lab4.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{38762062-625F-4914-B3D7-72D3BC1D130C}|3year_lab4.1.vcxproj|solutionrelative:3year_lab4.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "3year_lab4.1.cpp",
+              "DocumentMoniker": "C:\\Users\\elise\\OneDrive\\\u0423\u041D\u0418\u041A\\3\u041A\u0443\u0440\u0441\\\u0417\u041E\u0421\\3year_lab4.1\\3year_lab4.1\\3year_lab4.1.cpp",
+              "RelativeDocumentMoniker": "3year_lab4.1.cpp",
+              "ToolTip": "C:\\Users\\elise\\OneDrive\\\u0423\u041D\u0418\u041A\\3\u041A\u0443\u0440\u0441\\\u0417\u041E\u0421\\3year_lab4.1\\3year_lab4.1\\3year_lab4.1.cpp",
+              "RelativeToolTip": "3year_lab4.1.cpp",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAIYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T14:42:31.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
